@@ -27,7 +27,7 @@ When a MySQL or MariaDB server is running, Sloptify stores track metadata, play 
 
 ---
 
-### 2. Playback queue and playlist management
+### 2. Playlist management
 <img src="images/ss2.png" alt="Playback queue and playlist management" width="720"/>
 
 ---
