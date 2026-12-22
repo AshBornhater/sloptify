@@ -1,9 +1,17 @@
 # Sloptify
 
+[![Language](https://img.shields.io/badge/LANGUAGE-JAVA%2017-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)](https://www.oracle.com/java/)
+[![Interface](https://img.shields.io/badge/INTERFACE-JAVA%20SWING-E52424?style=for-the-badge&logo=java&logoColor=white)](#features)
+[![Database](https://img.shields.io/badge/DATABASE-MYSQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)](#database-schema)
+[![Audio](https://img.shields.io/badge/AUDIO-MP3%20%7C%20WAV-6DB33F?style=for-the-badge&logo=youtubemusic&logoColor=white)](#features)
+[![Application](https://img.shields.io/badge/APPLICATION-DESKTOP%20PLAYER-E52424?style=for-the-badge&logo=windows&logoColor=white)](#overview)
+[![Architecture](https://img.shields.io/badge/ARCHITECTURE-OOP-8250DF?style=for-the-badge)](#object-oriented-design)
+[![Build](https://img.shields.io/badge/BUILD-JDK%2017%2B-007396?style=for-the-badge&logo=openjdk&logoColor=white)](#requirements)
+
 Sloptify is a desktop music player built with Java 17, Java Swing, and MySQL as the final project for the Object Oriented Programming course.
 
-Author: Lalu Muhammad Izza Abda Maulana 
-Student ID: F1D02510067
+**Author:** Lalu Muhammad Izza Abda Maulana  
+**Student ID:** F1D02510067
 
 ## Overview
 
