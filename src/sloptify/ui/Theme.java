@@ -27,23 +27,23 @@ public final class Theme {
     public static final Color BG_SIDEBAR = new Color(0x18, 0x18, 0x1C);
     public static final Color BG_ELEVATED = new Color(0x20, 0x20, 0x25);
     public static final Color BG_HOVER = new Color(0x2A, 0x2A, 0x30);
-    public static final Color BG_SELECTED = new Color(0x3B, 0x16, 0x18);
+    public static final Color BG_SELECTED = new Color(0x16, 0x35, 0x2E);
     public static final Color BG_PLAYER_BAR = new Color(0x15, 0x15, 0x18);
     public static final Color BG_INPUT = new Color(0x1D, 0x1D, 0x22);
 
     // Borders and dividers
     public static final Color BORDER_SUBTLE = new Color(0x36, 0x36, 0x3E);
-    public static final Color BORDER_FOCUS = new Color(0xE5, 0x24, 0x24);
+    public static final Color BORDER_FOCUS = new Color(0x58, 0xFF, 0xD8);
 
     // Text hierarchy
     public static final Color TEXT_PRIMARY = new Color(0xFF, 0xFF, 0xFF);
     public static final Color TEXT_SECONDARY = new Color(0xB8, 0xBF, 0xC7);
     public static final Color TEXT_MUTED = new Color(0x88, 0x92, 0x9B);
 
-    // Red accent and semantic colors
-    public static final Color ACCENT = new Color(0xE5, 0x24, 0x24);
-    public static final Color ACCENT_HOVER = new Color(0xFF, 0x3B, 0x3B);
-    public static final Color ACCENT_SOFT = new Color(0xE5, 0x24, 0x24, 42);
+    // Cyan accent and semantic colors
+    public static final Color ACCENT = new Color(0x58, 0xFF, 0xD8);
+    public static final Color ACCENT_HOVER = new Color(0x7D, 0xFF, 0xE2);
+    public static final Color ACCENT_SOFT = new Color(0x58, 0xFF, 0xD8, 42);
     public static final Color DANGER = new Color(0xFF, 0x4D, 0x4D);
     public static final Color WARNING = new Color(0xE3, 0xA0, 0x3B);
 

@@ -1,7 +1,7 @@
 # Sloptify
 
 ![Java](https://img.shields.io/badge/Java-17-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![Swing](https://img.shields.io/badge/UI-Java%20Swing-E52424?style=flat-square)
+![Swing](https://img.shields.io/badge/UI-Java%20Swing-58FFD8?style=flat-square)
 ![MySQL](https://img.shields.io/badge/Database-MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 ![Audio](https://img.shields.io/badge/Audio-MP3%20%7C%20WAV-6DB33F?style=flat-square)
 ![OOP](https://img.shields.io/badge/Architecture-OOP-8250DF?style=flat-square)
@@ -47,7 +47,7 @@ When a MySQL or MariaDB server is running, Sloptify stores track metadata, play 
 - Clean shutdown: stops active audio lines and terminates any child media host process automatically when you close the window or exit from the terminal.
 - Live search and queue: filter tracks by title, artist, or album in real time, and manage the Up Next queue.
 - Persistent playlists: create and delete playlists, and add or remove tracks with JDBC transactions.
-- Responsive interface: dark surfaces with red accents (`#E52424`), bold `Helvetica-BlackOblique` headings, bold `Comic Sans MS` body text, and custom `Graphics2D` vector icons.
+- Responsive interface: dark surfaces with cyan accents (`#58FFD8`), bold `Helvetica-BlackOblique` headings, bold `Comic Sans MS` body text, and custom `Graphics2D` vector icons.
 
 ## Project structure
 
