@@ -52,7 +52,7 @@ When a MySQL or MariaDB server is running, Sloptify stores track metadata, play 
 ## Project structure
 
 ```text
-musicPlayer/         
+sloptify/         
 ├── lib/
 │   ├── jlayer-1.0.1.jar       # MP3 decoding library
 │   └── mysql-connector-j-26.10.0.jar
