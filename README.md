@@ -54,13 +54,13 @@ When a MySQL or MariaDB server is running, Sloptify stores track metadata, play 
 ```text
 sloptify/         
 ├── lib/
-│   ├── jlayer-1.0.1.jar       # MP3 decoding library
+│   ├── jlayer-1.0.1.jar       
 │   └── mysql-connector-j-26.10.0.jar
 ├── sql/
-│   └── schema.sql             # MySQL schema for tracks, playlists, and playlist_tracks
+│   └── schema.sql             
 ├── src/
 │   └── sloptify/
-│       ├── Main.java          # Application entry point and UI font defaults
+│       ├── Main.java          
 │       ├── config/
 │       │   └── DatabaseConfig.java
 │       ├── dao/
@@ -81,8 +81,8 @@ sloptify/
 │           ├── SidebarPanel.java
 │           ├── Theme.java
 │           └── TrackDialog.java
-├── bin/                       # Compiled .class files (bin/sloptify/...)
-└── run.bat                    # Windows compile and launch script
+├── bin/                       
+└── run.bat                    
 ```
 
 ## Object-oriented design
