@@ -1,17 +1,10 @@
-# Project documentation not meant for repository
-PRODUCT.md
-
-# Compiled Java output and temporary build files
 bin/
 *.class
 sources.txt
 *.log
 *.tmp
 hs_err_pid*
-
-# OS generated files
 Thumbs.db
 Desktop.ini
 .DS_Store
-
 .vscode
